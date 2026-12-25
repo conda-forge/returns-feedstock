@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: returns
-  version: "0.30.0"
+  version: "0.31.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/returns-${{ version }}.tar.gz
-  sha256: 126513ad16b6eb7d804ad289340b3b44f79bfb33496e641cd1b8b1766eb02254
+  sha256: d5891f56fa77d172fa852f2d1610b98255b86ed21fcea19b038c5291ee13322d
 
 build:
   number: 0
